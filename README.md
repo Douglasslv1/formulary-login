@@ -1,16 +1,25 @@
-# React + Vite
+🔐 React Login Form Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project showcases the development of a login form component built with React, designed with simplicity, clarity, and modern best practices in mind.
 
-Currently, two official plugins are available:
+✨ Features
+Clean and responsive UI
+Title and subtitle for clear context
+Input fields for user credentials
+Login button
+"Forgot Password" action
+Option for third-party authentication (e.g., Google login)
+🛠️ Built With
+React (Functional Components & Hooks)
+JavaScript (ES6+)
+CSS / Styled Components (depending on your implementation)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Getting Started
+Clone the repository:
+    git clone https://github.com/your-username/your-repo-name.git
 
-## React Compiler
+Install dependencies:
+    npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Run the project:  
+    npm start
